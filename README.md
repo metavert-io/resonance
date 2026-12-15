@@ -2,9 +2,9 @@
 
 **Your music. Your festival.** Drop in a song and take the front row. A virtual DJ works the decks, a crowd moves to the bass, and a wall of lasers can go completely dark just before the drop.
 
-[![Watch the 28-second Resonance trailer with sound. A DJ, festival crowd, kinetic screens and moving lights perform three tracks.](media/Resonance.webp)](media/Resonance.mp4)
+[![Watch the 28-second Resonance trailer with sound. A DJ, festival crowd, kinetic screens and moving lights perform three tracks.](media/Resonance.webp)](https://raw.githubusercontent.com/metavert-io/resonance/main/media/Resonance.mp4)
 
-**[Play the trailer with sound](media/Resonance.mp4)** · [Download the player](https://raw.githubusercontent.com/metavert-io/resonance/main/dist/index.html) · [Explore the nine Daedala operations](DAEDALA.md)
+**[Download the trailer with sound (MP4, 28s, 16 MB)](https://raw.githubusercontent.com/metavert-io/resonance/main/media/Resonance.mp4)** · [Download the player](https://raw.githubusercontent.com/metavert-io/resonance/main/dist/index.html) · [Explore the nine Daedala operations](DAEDALA.md)
 
 ## Take the decks
 
