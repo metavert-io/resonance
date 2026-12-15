@@ -1,0 +1,10 @@
+import './env.js';
+import {execFileSync} from 'node:child_process';
+import {renameSync,rmSync,mkdirSync} from 'node:fs';
+import {iosFiles} from './ios-files.js';
+const out='.local/Resonance-iOS-next.zip';
+mkdirSync('.local',{recursive:true});
+rmSync(out,{force:true});
+execFileSync('zip',['-q','-X',out,...iosFiles]);
+execFileSync('unzip',['-tq',out],{stdio:'inherit'});
+renameSync(out,'Resonance-iOS.zip');

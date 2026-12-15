@@ -1,0 +1,54 @@
+name: Resonance
+options:
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    CODE_SIGN_STYLE: Automatic
+    TARGETED_DEVICE_FAMILY: "1,2"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    SUPPORTS_MACCATALYST: NO
+targets:
+  Resonance:
+    type: application
+    platform: iOS
+    sources:
+      - path: App
+      - path: Resources
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.example.resonance
+        PRODUCT_NAME: Resonance
+        INFOPLIST_FILE: Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "4"
+  ResonanceTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: Tests
+    dependencies:
+      - target: Resonance
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.example.resonance.tests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  Resonance:
+    build:
+      targets:
+        Resonance: all
+    test:
+      config: Debug
+      targets:
+        - ResonanceTests
+    run:
+      config: Release
+      debugEnabled: false
+    archive:
+      config: Release

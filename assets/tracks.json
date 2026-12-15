@@ -1,0 +1,26 @@
+[
+  {
+    "id": "rising",
+    "title": "Rising Arpeggiators",
+    "score": "score.json",
+    "audio": "playback.m4a",
+    "sourceId": 522745993,
+    "showSeed": 3218530368
+  },
+  {
+    "id": "neuro",
+    "title": "Neuro Festival Mainstage",
+    "score": "neuro-score.json",
+    "audio": "neuro-playback.m4a",
+    "sourceId": 357634216,
+    "showSeed": 724114225
+  },
+  {
+    "id": "patient",
+    "title": "Patient Uplift",
+    "score": "patient-score.json",
+    "audio": "patient-playback.m4a",
+    "sourceId": 3446665989,
+    "showSeed": 134087895
+  }
+]

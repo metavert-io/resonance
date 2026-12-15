@@ -1,0 +1,1315 @@
+{
+  "duration": 206.4135,
+  "bpm": 174,
+  "confidence": 0.9811475143987652,
+  "tone": {
+    "low": 0.7582879477708551,
+    "high": 0.27066350730001965,
+    "key": 7,
+    "contrast": 0.6428662035682463
+  },
+  "edition": 0,
+  "id": 1,
+  "seed": 724114225,
+  "name": "Solstice",
+  "palette": [
+    "ff782d",
+    "ff2766",
+    "fff18c"
+  ],
+  "symmetry": 8,
+  "phase": 1.2888393334192225,
+  "soft": false,
+  "sections": [
+    {
+      "t": 0,
+      "end": 11.42,
+      "face": 1,
+      "wing": 4,
+      "laser": 4,
+      "move": 0,
+      "cue": "Halo",
+      "act": 0
+    },
+    {
+      "t": 11.42,
+      "end": 16.933,
+      "face": 4,
+      "wing": 4,
+      "laser": 3,
+      "move": 0,
+      "cue": "Lift",
+      "act": 0
+    },
+    {
+      "t": 16.933,
+      "end": 22.4506,
+      "face": 2,
+      "wing": 4,
+      "laser": -1,
+      "move": 2,
+      "cue": "Chase",
+      "act": 0
+    },
+    {
+      "t": 22.4506,
+      "end": 27.97,
+      "face": 1,
+      "wing": 2,
+      "laser": 3,
+      "move": 2,
+      "cue": "Mirror",
+      "act": 0
+    },
+    {
+      "t": 27.97,
+      "end": 33.4896,
+      "face": 2,
+      "wing": 2,
+      "laser": 4,
+      "move": 0,
+      "cue": "Ripple",
+      "act": 0
+    },
+    {
+      "t": 33.4896,
+      "end": 39.0074,
+      "face": 4,
+      "wing": 1,
+      "laser": 3,
+      "move": 0,
+      "cue": "Sweep",
+      "act": 0
+    },
+    {
+      "t": 39.0074,
+      "end": 44.5263,
+      "face": 1,
+      "wing": 2,
+      "laser": -1,
+      "move": 2,
+      "cue": "Negative",
+      "act": 0
+    },
+    {
+      "t": 44.5263,
+      "end": 50.0491,
+      "face": 4,
+      "wing": 4,
+      "laser": 3,
+      "move": 2,
+      "cue": "Fold",
+      "act": 0
+    },
+    {
+      "t": 50.0491,
+      "end": 58.3213,
+      "face": 2,
+      "wing": 4,
+      "laser": 4,
+      "move": 3,
+      "cue": "Halo",
+      "act": 0
+    },
+    {
+      "t": 58.3213,
+      "end": 66.6015,
+      "face": 1,
+      "wing": 1,
+      "laser": 3,
+      "move": 3,
+      "cue": "Lift",
+      "act": 0
+    },
+    {
+      "t": 66.6015,
+      "end": 72.1101,
+      "face": 2,
+      "wing": 4,
+      "laser": -1,
+      "move": 1,
+      "cue": "Chase",
+      "act": 0
+    },
+    {
+      "t": 72.1101,
+      "end": 77.6264,
+      "face": 2,
+      "wing": 2,
+      "laser": 4,
+      "move": 2,
+      "cue": "Mirror",
+      "act": 1
+    },
+    {
+      "t": 77.6264,
+      "end": 85.8908,
+      "face": 1,
+      "wing": 4,
+      "laser": 3,
+      "move": 0,
+      "cue": "Ripple",
+      "act": 1
+    },
+    {
+      "t": 85.8908,
+      "end": 94.1703,
+      "face": 2,
+      "wing": 2,
+      "laser": 4,
+      "move": 1,
+      "cue": "Sweep",
+      "act": 1
+    },
+    {
+      "t": 94.1703,
+      "end": 102.4416,
+      "face": 4,
+      "wing": 4,
+      "laser": -1,
+      "move": 3,
+      "cue": "Negative",
+      "act": 1
+    },
+    {
+      "t": 102.4416,
+      "end": 110.7101,
+      "face": 1,
+      "wing": 1,
+      "laser": 4,
+      "move": 2,
+      "cue": "Fold",
+      "act": 1
+    },
+    {
+      "t": 110.7101,
+      "end": 121.7461,
+      "face": 4,
+      "wing": 4,
+      "laser": 3,
+      "move": 0,
+      "cue": "Halo",
+      "act": 1
+    },
+    {
+      "t": 121.7461,
+      "end": 127.2497,
+      "face": 2,
+      "wing": 4,
+      "laser": 4,
+      "move": 1,
+      "cue": "Lift",
+      "act": 1
+    },
+    {
+      "t": 127.2497,
+      "end": 138.2809,
+      "face": 1,
+      "wing": 1,
+      "laser": -1,
+      "move": 1,
+      "cue": "Chase",
+      "act": 1
+    },
+    {
+      "t": 138.2809,
+      "end": 149.2703,
+      "face": 4,
+      "wing": 2,
+      "laser": 3,
+      "move": 3,
+      "cue": "Mirror",
+      "act": 2
+    },
+    {
+      "t": 149.2703,
+      "end": 154.7876,
+      "face": 2,
+      "wing": 4,
+      "laser": 4,
+      "move": 1,
+      "cue": "Ripple",
+      "act": 2
+    },
+    {
+      "t": 154.7876,
+      "end": 160.2898,
+      "face": 1,
+      "wing": 1,
+      "laser": 3,
+      "move": 0,
+      "cue": "Sweep",
+      "act": 2
+    },
+    {
+      "t": 160.2898,
+      "end": 168.5408,
+      "face": 2,
+      "wing": 1,
+      "laser": -1,
+      "move": 2,
+      "cue": "Negative",
+      "act": 2
+    },
+    {
+      "t": 168.5408,
+      "end": 174.06,
+      "face": 4,
+      "wing": 4,
+      "laser": 3,
+      "move": 1,
+      "cue": "Fold",
+      "act": 2
+    },
+    {
+      "t": 174.06,
+      "end": 182.6099,
+      "face": 1,
+      "wing": 2,
+      "laser": 4,
+      "move": 3,
+      "cue": "Halo",
+      "act": 2
+    },
+    {
+      "t": 182.6099,
+      "end": 193.5945,
+      "face": 4,
+      "wing": 2,
+      "laser": 3,
+      "move": 1,
+      "cue": "Lift",
+      "act": 2
+    },
+    {
+      "t": 193.5945,
+      "end": 201.6,
+      "face": 2,
+      "wing": 1,
+      "laser": -1,
+      "move": 3,
+      "cue": "Chase",
+      "act": 2
+    },
+    {
+      "t": 201.6,
+      "end": 206.4135,
+      "face": 1,
+      "wing": 4,
+      "laser": 3,
+      "move": 1,
+      "cue": "Mirror",
+      "act": 2
+    }
+  ],
+  "cuts": [
+    {
+      "t": 0,
+      "end": 5.5579,
+      "mode": 0,
+      "side": 1
+    },
+    {
+      "t": 5.5579,
+      "end": 9.5579,
+      "mode": 5,
+      "side": 1
+    },
+    {
+      "t": 9.5579,
+      "end": 11.42,
+      "mode": 4,
+      "side": -1
+    },
+    {
+      "t": 11.42,
+      "end": 16.933,
+      "mode": 1,
+      "side": -1
+    },
+    {
+      "t": 16.933,
+      "end": 22.4506,
+      "mode": 3,
+      "side": 1
+    },
+    {
+      "t": 22.4506,
+      "end": 27.97,
+      "mode": 4,
+      "side": -1
+    },
+    {
+      "t": 27.97,
+      "end": 33.4896,
+      "mode": 0,
+      "side": 1
+    },
+    {
+      "t": 33.4896,
+      "end": 39.0074,
+      "mode": 4,
+      "side": -1
+    },
+    {
+      "t": 39.0074,
+      "end": 44.5263,
+      "mode": 3,
+      "side": 1
+    },
+    {
+      "t": 44.5263,
+      "end": 50.0491,
+      "mode": 0,
+      "side": -1
+    },
+    {
+      "t": 50.0491,
+      "end": 58.3213,
+      "mode": 0,
+      "side": 1
+    },
+    {
+      "t": 58.3213,
+      "end": 66.6015,
+      "mode": 0,
+      "side": -1
+    },
+    {
+      "t": 66.6015,
+      "end": 72.1101,
+      "mode": 3,
+      "side": 1
+    },
+    {
+      "t": 72.1101,
+      "end": 77.6264,
+      "mode": 0,
+      "side": -1
+    },
+    {
+      "t": 77.6264,
+      "end": 85.8908,
+      "mode": 3,
+      "side": 1
+    },
+    {
+      "t": 85.8908,
+      "end": 94.1703,
+      "mode": 0,
+      "side": -1
+    },
+    {
+      "t": 94.1703,
+      "end": 102.4416,
+      "mode": 1,
+      "side": 1
+    },
+    {
+      "t": 102.4416,
+      "end": 110.7101,
+      "mode": 0,
+      "side": -1
+    },
+    {
+      "t": 110.7101,
+      "end": 116.2259,
+      "mode": 0,
+      "side": 1
+    },
+    {
+      "t": 116.2259,
+      "end": 121.7461,
+      "mode": 3,
+      "side": -1
+    },
+    {
+      "t": 121.7461,
+      "end": 125.7461,
+      "mode": 5,
+      "side": 1
+    },
+    {
+      "t": 125.7461,
+      "end": 127.2497,
+      "mode": 4,
+      "side": -1
+    },
+    {
+      "t": 127.2497,
+      "end": 132.769,
+      "mode": 1,
+      "side": 1
+    },
+    {
+      "t": 132.769,
+      "end": 138.2809,
+      "mode": 3,
+      "side": -1
+    },
+    {
+      "t": 138.2809,
+      "end": 143.781,
+      "mode": 0,
+      "side": 1
+    },
+    {
+      "t": 143.781,
+      "end": 149.2703,
+      "mode": 3,
+      "side": -1
+    },
+    {
+      "t": 149.2703,
+      "end": 154.7876,
+      "mode": 1,
+      "side": 1
+    },
+    {
+      "t": 154.7876,
+      "end": 160.2898,
+      "mode": 2,
+      "side": -1
+    },
+    {
+      "t": 160.2898,
+      "end": 168.5408,
+      "mode": 4,
+      "side": 1
+    },
+    {
+      "t": 168.5408,
+      "end": 174.06,
+      "mode": 0,
+      "side": -1
+    },
+    {
+      "t": 174.06,
+      "end": 182.6099,
+      "mode": 3,
+      "side": 1
+    },
+    {
+      "t": 182.6099,
+      "end": 188.1059,
+      "mode": 0,
+      "side": -1
+    },
+    {
+      "t": 188.1059,
+      "end": 193.5945,
+      "mode": 0,
+      "side": 1
+    },
+    {
+      "t": 193.5945,
+      "end": 201.6,
+      "mode": 0,
+      "side": -1
+    },
+    {
+      "t": 201.6,
+      "end": 206.4135,
+      "mode": 0,
+      "side": 1
+    }
+  ],
+  "reveals": [
+    {
+      "at": 52.6,
+      "weight": 0.7263681564717266,
+      "rise": 0.469469241604658,
+      "merit": 1.2947681564717266,
+      "effect": "Eclipse",
+      "length": 10.206896551724139
+    },
+    {
+      "at": 107.6,
+      "weight": 0.7971449930922342,
+      "rise": 0.47984654627772905,
+      "merit": 0.9885449930922342,
+      "effect": "Flame",
+      "length": 10.206896551724139
+    },
+    {
+      "at": 198.58,
+      "weight": 0.8047910450339436,
+      "rise": 0.48763437494422635,
+      "merit": 1.0715910450339436,
+      "effect": "Fountains",
+      "length": 7.833499999999987
+    }
+  ],
+  "lighting": [
+    {
+      "at": 2.52,
+      "period": 0.352,
+      "kind": "rise",
+      "weight": 0.676,
+      "bass": 0.3847,
+      "air": 0.4968,
+      "before": 0.0527,
+      "after": 0.2216,
+      "move": "Climb",
+      "sign": -1,
+      "lead": 1.008,
+      "tail": 2.301,
+      "power": 1,
+      "dark": 0,
+      "shift": 0
+    },
+    {
+      "at": 6.42,
+      "period": 0.3465,
+      "kind": "break",
+      "weight": 0.2825,
+      "bass": -0.2476,
+      "air": -0.0976,
+      "before": 0.1956,
+      "after": 0.0535,
+      "move": "Fall",
+      "sign": 1,
+      "lead": 0.1213,
+      "tail": 2.079,
+      "power": 0.535,
+      "dark": 0,
+      "shift": 0
+    },
+    {
+      "at": 11.42,
+      "period": 0.3515,
+      "kind": "rise",
+      "weight": 0.2826,
+      "bass": -0.0133,
+      "air": 0.2294,
+      "before": 0.0464,
+      "after": 0.0362,
+      "move": "Climb",
+      "sign": -1,
+      "lead": 0.5975,
+      "tail": 1.5458,
+      "power": 0.5351,
+      "dark": 0,
+      "shift": 0
+    },
+    {
+      "at": 14.04,
+      "period": 0.3452,
+      "kind": "return",
+      "weight": 0.3818,
+      "bass": 0.3344,
+      "air": -0.1012,
+      "before": 0.2457,
+      "after": 0.5146,
+      "move": "Downbeat",
+      "sign": 1,
+      "lead": 0.5868,
+      "tail": 1.726,
+      "power": 0.67,
+      "dark": 0,
+      "shift": 0
+    },
+    {
+      "at": 19.7,
+      "period": 0.3452,
+      "kind": "sweep",
+      "weight": 0.2488,
+      "bass": 0.0117,
+      "air": -0.2072,
+      "before": 0.26,
+      "after": 0.2911,
+      "move": "Sweep",
+      "sign": -1,
+      "lead": 0.5868,
+      "tail": 1.726,
+      "power": 0.4892,
+      "dark": 0,
+      "shift": 0
+    },
+    {
+      "at": 30.4,
+      "period": 0.3422,
+      "kind": "return",
+      "weight": 0.5242,
+      "bass": 0.4211,
+      "air": -0.0798,
+      "before": 0.2754,
+      "after": 0.6371,
+      "move": "Split",
+      "sign": 1,
+      "lead": 1.2661,
+      "tail": 2.7376,
+      "power": 0.8637,
+      "dark": 0,
+      "shift": 2
+    },
+    {
+      "at": 47.46,
+      "period": 0.3533,
+      "kind": "break",
+      "weight": 0.3831,
+      "bass": -0.3448,
+      "air": 0.0406,
+      "before": 0.5956,
+      "after": 0.2773,
+      "move": "Fall",
+      "sign": -1,
+      "lead": 0.1237,
+      "tail": 2.1198,
+      "power": 0.6718,
+      "dark": 0,
+      "shift": 0
+    },
+    {
+      "at": 52.6,
+      "period": 0.3427,
+      "kind": "return",
+      "weight": 0.6922,
+      "bass": 0.5766,
+      "air": -0.1666,
+      "before": 0.0824,
+      "after": 0.6648,
+      "effect": "Eclipse",
+      "move": "Launch",
+      "sign": 1,
+      "lead": 1.268,
+      "tail": 2.7416,
+      "power": 1,
+      "dark": 0.3838,
+      "shift": 2
+    },
+    {
+      "at": 69.34,
+      "period": 0.352,
+      "kind": "break",
+      "weight": 0.265,
+      "bass": -0.1562,
+      "air": -0.0495,
+      "before": 0.659,
+      "after": 0.3776,
+      "move": "Fall",
+      "sign": -1,
+      "lead": 0.1232,
+      "tail": 2.112,
+      "power": 0.5112,
+      "dark": 0,
+      "shift": 0
+    },
+    {
+      "at": 74.72,
+      "period": 0.3423,
+      "kind": "return",
+      "weight": 0.4368,
+      "bass": 0.3241,
+      "air": -0.1149,
+      "before": 0.1562,
+      "after": 0.6148,
+      "move": "Downbeat",
+      "sign": 1,
+      "lead": 0.5819,
+      "tail": 1.7115,
+      "power": 0.7448,
+      "dark": 0,
+      "shift": 1
+    },
+    {
+      "at": 89.34,
+      "period": 0.3424,
+      "kind": "return",
+      "weight": 0.3331,
+      "bass": 0.2154,
+      "air": -0.0117,
+      "before": 0.4581,
+      "after": 0.5998,
+      "move": "Split",
+      "sign": -1,
+      "lead": 0.5821,
+      "tail": 1.121,
+      "power": 0.6038,
+      "dark": 0,
+      "shift": 0
+    },
+    {
+      "at": 91.24,
+      "period": 0.3405,
+      "kind": "break",
+      "weight": 0.3669,
+      "bass": -0.2668,
+      "air": -0.0539,
+      "before": 0.6115,
+      "after": 0.5257,
+      "move": "Fall",
+      "sign": 1,
+      "lead": 0.1192,
+      "tail": 2.043,
+      "power": 0.6498,
+      "dark": 0,
+      "shift": 0
+    },
+    {
+      "at": 96.78,
+      "period": 0.3424,
+      "kind": "return",
+      "weight": 0.3339,
+      "bass": 0.1879,
+      "air": -0.227,
+      "before": 0.3313,
+      "after": 0.6937,
+      "move": "Launch",
+      "sign": -1,
+      "lead": 0.5821,
+      "tail": 1.712,
+      "power": 0.6049,
+      "dark": 0,
+      "shift": 0
+    },
+    {
+      "at": 107.6,
+      "period": 0.352,
+      "kind": "return",
+      "weight": 0.641,
+      "bass": 0.566,
+      "air": 0.0198,
+      "before": 0.2976,
+      "after": 0.8266,
+      "effect": "Flame",
+      "move": "Downbeat",
+      "sign": 1,
+      "lead": 1.3024,
+      "tail": 2.816,
+      "power": 1,
+      "dark": 0.2394,
+      "shift": 3
+    },
+    {
+      "at": 116.16,
+      "period": 0.3452,
+      "kind": "break",
+      "weight": 0.2551,
+      "bass": -0.1126,
+      "air": -0.1193,
+      "before": 0.8088,
+      "after": 0.6231,
+      "move": "Fall",
+      "sign": -1,
+      "lead": 0.1208,
+      "tail": 2.0712,
+      "power": 0.4977,
+      "dark": 0,
+      "shift": 0
+    },
+    {
+      "at": 130.12,
+      "period": 0.3461,
+      "kind": "break",
+      "weight": 0.3197,
+      "bass": -0.2232,
+      "air": -0.1477,
+      "before": 0.5899,
+      "after": 0.4171,
+      "move": "Fall",
+      "sign": 1,
+      "lead": 0.1211,
+      "tail": 2.0766,
+      "power": 0.5856,
+      "dark": 0,
+      "shift": 0
+    },
+    {
+      "at": 135.36,
+      "period": 0.3512,
+      "kind": "return",
+      "weight": 0.2593,
+      "bass": 0.1893,
+      "air": -0.0254,
+      "before": 0.2041,
+      "after": 0.4124,
+      "move": "Split",
+      "sign": -1,
+      "lead": 0.597,
+      "tail": 1.756,
+      "power": 0.5034,
+      "dark": 0,
+      "shift": 0
+    },
+    {
+      "at": 140.9,
+      "period": 0.345,
+      "kind": "return",
+      "weight": 0.3836,
+      "bass": 0.2833,
+      "air": -0.0693,
+      "before": 0.483,
+      "after": 0.7839,
+      "move": "Launch",
+      "sign": 1,
+      "lead": 0.5865,
+      "tail": 1.725,
+      "power": 0.6725,
+      "dark": 0,
+      "shift": 0
+    },
+    {
+      "at": 151.7,
+      "period": 0.345,
+      "kind": "return",
+      "weight": 0.6738,
+      "bass": 0.5336,
+      "air": -0.0154,
+      "before": 0.1809,
+      "after": 0.8556,
+      "move": "Downbeat",
+      "sign": -1,
+      "lead": 1.2765,
+      "tail": 2.76,
+      "power": 1,
+      "dark": 0,
+      "shift": 2
+    },
+    {
+      "at": 174.06,
+      "period": 0.345,
+      "kind": "break",
+      "weight": 0.6467,
+      "bass": -0.5516,
+      "air": -0.1619,
+      "before": 0.7797,
+      "after": 0.3361,
+      "move": "Fall",
+      "sign": 1,
+      "lead": 0.1207,
+      "tail": 1.298,
+      "power": 1,
+      "dark": 0,
+      "shift": 0
+    },
+    {
+      "at": 176.26,
+      "period": 0.341,
+      "kind": "return",
+      "weight": 0.582,
+      "bass": 0.4515,
+      "air": -0.0206,
+      "before": 0.0847,
+      "after": 0.6819,
+      "move": "Split",
+      "sign": -1,
+      "lead": 0.88,
+      "tail": 2.728,
+      "power": 0.9423,
+      "dark": 0,
+      "shift": 1
+    },
+    {
+      "at": 184.84,
+      "period": 0.3451,
+      "kind": "return",
+      "weight": 0.627,
+      "bass": 0.4647,
+      "air": -0.1785,
+      "before": 0.3027,
+      "after": 0.9806,
+      "move": "Launch",
+      "sign": 1,
+      "lead": 1.2769,
+      "tail": 2.7608,
+      "power": 1,
+      "dark": 0,
+      "shift": 0
+    },
+    {
+      "at": 190.14,
+      "period": 0.3497,
+      "kind": "return",
+      "weight": 0.2681,
+      "bass": 0.1639,
+      "air": -0.0902,
+      "before": 0.7024,
+      "after": 0.9569,
+      "move": "Downbeat",
+      "sign": -1,
+      "lead": 0.5945,
+      "tail": 1.7485,
+      "power": 0.5154,
+      "dark": 0,
+      "shift": 0
+    },
+    {
+      "at": 196.48,
+      "period": 0.3515,
+      "kind": "break",
+      "weight": 0.7237,
+      "bass": -0.6426,
+      "air": -0.1506,
+      "before": 0.6725,
+      "after": 0.2333,
+      "move": "Fall",
+      "sign": 1,
+      "lead": 0.123,
+      "tail": 1.239,
+      "power": 1,
+      "dark": 0,
+      "shift": 0
+    },
+    {
+      "at": 198.58,
+      "period": 0.334,
+      "kind": "return",
+      "weight": 0.675,
+      "bass": 0.5625,
+      "air": 0.1212,
+      "before": 0.1516,
+      "after": 0.6533,
+      "effect": "Fountains",
+      "move": "Split",
+      "sign": -1,
+      "lead": 0.84,
+      "tail": 1.7818,
+      "power": 1,
+      "dark": 0.3741,
+      "shift": 1
+    },
+    {
+      "at": 201.6,
+      "period": 0.3461,
+      "kind": "sweep",
+      "weight": 0.5775,
+      "bass": 0.1417,
+      "air": -0.4704,
+      "before": 0.866,
+      "after": 0.9493,
+      "move": "Sweep",
+      "sign": 1,
+      "lead": 1.208,
+      "tail": 1.4632,
+      "power": 0.9362,
+      "dark": 0,
+      "shift": 0
+    },
+    {
+      "at": 204.08,
+      "period": 0.3474,
+      "kind": "break",
+      "weight": 0.9891,
+      "bass": -0.7231,
+      "air": -0.2784,
+      "before": 0.6471,
+      "after": 0.1502,
+      "move": "Fall",
+      "sign": -1,
+      "lead": 0.1216,
+      "tail": 2.0844,
+      "power": 1,
+      "dark": 0,
+      "shift": 0
+    }
+  ],
+  "screens": {
+    "route": 1,
+    "chapters": [
+      {
+        "at": 0,
+        "id": 3,
+        "name": "Shutters",
+        "period": 0.3448275862068966,
+        "attack": "Opening",
+        "end": 52.6,
+        "lead": 0
+      },
+      {
+        "at": 52.6,
+        "id": 4,
+        "name": "Signal",
+        "period": 0.3427,
+        "attack": "Launch",
+        "end": 107.6,
+        "lead": 1.7135
+      },
+      {
+        "at": 107.6,
+        "id": 5,
+        "name": "Quicksilver",
+        "period": 0.352,
+        "attack": "Downbeat",
+        "end": 206.4135,
+        "lead": 1.7599999999999998
+      }
+    ],
+    "reprise": null,
+    "openings": [
+      {
+        "at": 14.04,
+        "period": 0.3452
+      },
+      {
+        "at": 30.4,
+        "period": 0.3422
+      },
+      {
+        "at": 74.72,
+        "period": 0.3423
+      },
+      {
+        "at": 89.34,
+        "period": 0.3424
+      },
+      {
+        "at": 96.78,
+        "period": 0.3424
+      },
+      {
+        "at": 140.9,
+        "period": 0.345
+      },
+      {
+        "at": 151.7,
+        "period": 0.345
+      },
+      {
+        "at": 176.26,
+        "period": 0.341
+      },
+      {
+        "at": 184.84,
+        "period": 0.3451
+      },
+      {
+        "at": 198.58,
+        "period": 0.334
+      }
+    ],
+    "typography": {
+      "family": "Friction",
+      "accent": "Radiance",
+      "cues": [
+        {
+          "at": 52.6,
+          "end": 56.9465,
+          "word": "TREMOR",
+          "parts": [
+            "TREM",
+            "OR"
+          ],
+          "taps": [
+            52.6,
+            53.1503
+          ],
+          "wide": true,
+          "style": "Relay",
+          "styleId": 1,
+          "cycle": 0
+        },
+        {
+          "at": 56.9465,
+          "end": 62.4659,
+          "word": "HAVOC",
+          "parts": [
+            "HA",
+            "VOC"
+          ],
+          "taps": [
+            56.9465,
+            57.2891
+          ],
+          "wide": false,
+          "style": "Afterimage",
+          "styleId": 2,
+          "cycle": 0
+        },
+        {
+          "at": 62.4659,
+          "end": 65.2208,
+          "word": "NEON",
+          "parts": [
+            "NE",
+            "ON"
+          ],
+          "taps": [
+            62.4659,
+            62.8087
+          ],
+          "wide": true,
+          "style": "Relay",
+          "styleId": 1,
+          "cycle": 0
+        },
+        {
+          "at": 65.2208,
+          "end": 69.361,
+          "word": "CRUSH",
+          "parts": [
+            "CRUSH"
+          ],
+          "taps": [
+            65.2208
+          ],
+          "wide": false,
+          "style": "Afterimage",
+          "styleId": 2,
+          "cycle": 0
+        },
+        {
+          "at": 69.361,
+          "end": 74.72,
+          "word": "PANIC",
+          "parts": [
+            "PAN",
+            "IC"
+          ],
+          "taps": [
+            69.361,
+            69.7065
+          ],
+          "wide": true,
+          "style": "Relay",
+          "styleId": 1,
+          "cycle": 0
+        },
+        {
+          "at": 74.72,
+          "end": 77.6264,
+          "word": "GLOW",
+          "parts": [
+            "GLOW"
+          ],
+          "taps": [
+            74.72
+          ],
+          "wide": false,
+          "style": "Silhouette",
+          "styleId": 4,
+          "cycle": 0
+        },
+        {
+          "at": 77.6264,
+          "end": 83.1456,
+          "word": "FRICTION",
+          "parts": [
+            "FRIC",
+            "TION"
+          ],
+          "taps": [
+            77.6264,
+            77.9688
+          ],
+          "wide": false,
+          "style": "Afterimage",
+          "styleId": 2,
+          "cycle": 0
+        },
+        {
+          "at": 83.1456,
+          "end": 87.27,
+          "word": "CHAOS",
+          "parts": [
+            "CHA",
+            "OS"
+          ],
+          "taps": [
+            83.1456,
+            83.4884
+          ],
+          "wide": true,
+          "style": "Relay",
+          "styleId": 1,
+          "cycle": 0
+        },
+        {
+          "at": 87.27,
+          "end": 92.8008,
+          "word": "EMBER",
+          "parts": [
+            "EM",
+            "BER"
+          ],
+          "taps": [
+            87.27,
+            87.6214
+          ],
+          "wide": false,
+          "style": "Afterimage",
+          "styleId": 2,
+          "cycle": 0
+        },
+        {
+          "at": 92.8008,
+          "end": 96.9289,
+          "word": "VORTEX",
+          "parts": [
+            "VOR",
+            "TEX"
+          ],
+          "taps": [
+            92.8008,
+            93.1463
+          ],
+          "wide": true,
+          "style": "Relay",
+          "styleId": 1,
+          "cycle": 0
+        },
+        {
+          "at": 96.9289,
+          "end": 101.0666,
+          "word": "SHRED",
+          "parts": [
+            "SHRED"
+          ],
+          "taps": [
+            96.9289
+          ],
+          "wide": false,
+          "style": "Afterimage",
+          "styleId": 2,
+          "cycle": 0
+        },
+        {
+          "at": 101.0666,
+          "end": 103.8214,
+          "word": "AQUA",
+          "parts": [
+            "A",
+            "QUA"
+          ],
+          "taps": [
+            101.0666,
+            101.4089
+          ],
+          "wide": true,
+          "style": "Relay",
+          "styleId": 1,
+          "cycle": 0
+        },
+        {
+          "at": 103.8214,
+          "end": 107.6,
+          "word": "DROP",
+          "parts": [
+            "DROP"
+          ],
+          "taps": [
+            103.8214
+          ],
+          "wide": false,
+          "style": "Afterimage",
+          "styleId": 2,
+          "cycle": 0
+        }
+      ]
+    }
+  },
+  "crowd": {
+    "at": 184.84,
+    "period": 0.3451,
+    "name": "Confetti",
+    "kind": "confetti",
+    "length": 9,
+    "seed": 724114225
+  },
+  "finale": {
+    "mode": "Dissolve",
+    "end": 206.4135,
+    "fade": 2.7586206896551726,
+    "start": 203.65487931034482
+  }
+}

@@ -1,0 +1,1 @@
+{"name":"resonance","title":"Resonance","description":"A music-directed generative festival stage.","daedala":"0.1.1","scenes":["plugins/festival/checks/*.ts"],"page":{"build":"node tools/build.js","dist":"dist","entry":"index.html"}}

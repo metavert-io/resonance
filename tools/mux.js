@@ -1,0 +1,17 @@
+import './env.js';
+import {execFileSync} from 'node:child_process';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import tracks from '../assets/tracks.json' with {type:'json'};
+const file=process.argv[2],id=process.argv[3]||(file?.includes('Resonance-neuro')?'neuro':'rising');
+const track=tracks.find(t=>t.id===id);
+if(!track)throw Error('Unknown track ID');
+const out='artifacts/'+track.title.replaceAll(' ','-')+'.mp4';
+if(!file)throw Error('Supply the full-length Resonance.h264 from dist/studio.html');
+const {duration}=JSON.parse(readFileSync('assets/'+track.score));
+execFileSync('ffmpeg',['-v','error','-y','-fflags','+genpts','-r','30','-f','h264','-i',file,'-i','assets/'+track.audio,'-map','0:v','-map','1:a','-c','copy','-movflags','+faststart','-metadata','title='+track.title+' • Resonance',out]);
+const result=JSON.parse(execFileSync('ffprobe',['-v','error','-show_entries','stream=codec_name,width,height,channels,duration,nb_frames','-of','json',out]));
+const [video,audio]=result.streams;
+assert.equal(+video.nb_frames,Math.round(duration*30));assert.equal(audio.channels,2);
+assert.ok(Math.abs(+audio.duration-Number(video.duration))<.06);
+console.log(result.streams);

@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><title>Resonance · Daedala</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>/*CSS*/</style></head>
+<body>
+<audio id="music" preload="auto" playsinline></audio>
+<canvas id="stage" aria-label="A live festival stage synchronized to your track"></canvas>
+<div id="shade"></div>
+<header>
+ <div class="brand"><i></i>RESONANCE</div>
+ <button id="resumeDirector" hidden>Resume Director</button>
+ <nav><button id="tracks" aria-expanded="false" aria-controls="library" title="Tracks (T to switch)">{{MusicNotes}}Tracks{{CaretDown}}</button><button id="load" aria-label="Load track">{{UploadSimple}}<span>Load track</span></button><input hidden id="file" type="file" multiple accept=".zip,.lrc,audio/*,.m4a,.mp4,.mp3,.wav,.opus,.flac,.ogg,.aac">
+ <button id="settings" title="Show settings" aria-label="Show settings" aria-expanded="false">{{SlidersHorizontal}}</button>
+ <button id="full" title="Fullscreen (F)" aria-label="Fullscreen">{{ArrowsOut}}</button></nav>
+</header>
+<main>
+ <div class="song">
+  <button id="play" aria-label="Play" title="Play or pause (Space)">{{Play}}</button>
+  <div class="credit"><div class="over"><span id="source">BUILT-IN TRACK</span> <b></b> <span id="edition"></span></div>
+   <h1 id="title">Rising Arpeggiators</h1></div>
+  <div class="tools">
+   <button id="remix" title="New arrangement (R)" aria-label="New arrangement">{{ShuffleAngular}}<span>New show</span></button>
+   <button id="view" title="Camera (C)" aria-label="Select camera" aria-expanded="false">{{Camera}}<span id="viewName">Director</span>{{CaretDown}}</button>
+   <button id="mute" title="Mute (M)" aria-label="Mute">{{SpeakerHigh}}</button><input type="range" min="0" max="1" value=".76" step=".01" id="vol" autocomplete="off" aria-label="Volume">
+  </div>
+ </div>
+ <div class="seek"><time id="elapsed">0:00</time><div class="track"><canvas id="wave"></canvas>
+ <input id="seek" autocomplete="off" type="range" step=".02" min="0" max="187" value="0" aria-label="Track position"></div><time id="length">3:07</time></div>
+</main>
+<section id="library" aria-label="Tracks" hidden>
+ <div class="split"><h2 id="trackHeading">Built-in tracks</h2><button id="closeTracks" aria-label="Close tracks">{{X}}</button></div>
+ <div id="trackList"></div>
+</section>
+<section id="cameras"  hidden aria-label="Cameras"></section>
+<section id="menu" hidden>
+ <div class="split"><h2>Show settings</h2><button id="close" aria-label="Close">{{X}}</button></div>
+ <p id="audioInfo" hidden></p>
+ <label>Reduced motion &amp; flashes<input id="calm" type="checkbox"></label>
+ <label>Backstage monitor<input id="stats" type="checkbox"></label>
+ <label>Repeat track<input id="loop" type="checkbox"></label>
+ <label id="hookLabel" hidden>Filtered lyrics<select id="lyricMode" autocomplete="off"><option value="phrases" selected>Phrases</option><option value="accents">Single words</option><option value="off">Off</option></select></label>
+ <p id="lyricInfo" hidden></p>
+ <button hidden id="hook" title="Next lyric accent (L)">{{Play}}Next lyric accent <kbd>L</kbd></button>
+ <button id="highlight"  title="Next highlight (N)">{{Play}}Next highlight <kbd>N</kbd></button>
+ <button id="visual" title="Next visual cue (V)">{{Play}}Next visual cue <kbd>V</kbd></button>
+ <button id="reset">{{ArrowCounterClockwise}}Original show</button>
+
+ <p>Open audio with embedded lyrics, a matching LRC, or an album ZIP. Only approved words can appear. Audio stays local and unchanged.</p>
+ <p class="byline">MADE WITH DAEDALA</p>
+</section>
+<section id="monitor" hidden><h2>Backstage</h2><div id="readout"></div><div id="meters"></div></section>
+<div id="toast" role="status" hidden></div>
+<div id="busy" role="status">Preparing the stage</div>
+<div id="drop" hidden>Drop audio, audio + LRC, or an album ZIP</div>
+<script>/*SCRIPT*/</script></body></html>

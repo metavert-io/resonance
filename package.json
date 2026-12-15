@@ -1,0 +1,28 @@
+{
+  "name": "resonance",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "three": "0.187.0",
+    "@dimforge/rapier3d-simd-compat": "0.21.0",
+    "webgpu": "0.6.2"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "typescript": "5.6.3"
+  },
+  "scripts": {
+    "postinstall": "node tools/link.js",
+    "build": "node tools/build.js",
+    "build:ios": "node tools/ios.js",
+    "pack:ios": "node tools/ios.js && node tools/pack-ios.js",
+    "test": "node --test tests/*.test.js && node tools/daedala.js plugin test festival",
+    "daedala": "node tools/daedala.js",
+    "plan": "node tools/plan.js",
+    "pack": "node tools/pack.js"
+  }
+}
